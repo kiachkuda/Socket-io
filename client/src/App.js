@@ -23,7 +23,7 @@ function App() {
   return (
     <div className="App">
       { !showChat ? (
-      <div>
+      <div className="chat-area">
       <p>Join a Room</p>
       <input type="text" 
       placeholder='username...'
