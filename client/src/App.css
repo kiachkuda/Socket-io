@@ -1,0 +1,16 @@
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    margin: auto;
+    gap: 5;
+    flex-direction: column;
+}
+
+.chat-body {
+  overflow-y: auto;
+  height: 300px;
+}
+
+
